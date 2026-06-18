@@ -1,0 +1,44 @@
+.bg-dark {
+    background-color: #2c3e91 !important;
+}
+.btn-primary {
+    background-color: #2c3e91;
+    border-color: #2c3e91;
+}
+.btn-primary:hover {
+    background-color: #1f2d6e;
+    border-color: #1f2d6e;
+}
+.card img {
+    border-radius: 8px 8px 0 0;
+    height: 200px;
+    object-fit: cover;
+}
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+.row > [class*="col-"] {
+    display: flex;
+    flex-direction: column;
+}
+.card {
+    flex: 1;
+    width: 100%;
+}
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.card-body .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.carousel-item img {
+    height: 350px;
+    object-fit: cover;
+}
